@@ -1,0 +1,38 @@
+CampusSetuERP
+Version 1.0.2
+Release date: pending management approval (development build 2026-12-08)
+
+Developed by SAISCOM - AI SaaS LAB (saiscom.in)
+
+Platform: Laravel 13.45, PHP 8.2+ (tested on PHP 8.5.13), MySQL / MariaDB (tested on MariaDB 10.11.19), Bootstrap 5.3.3
+Database: 84 tables (database/schema.sql), 11 migrations
+
+Version 1.0.2 - Software Updates page and Licence page (no database changes)
+- New page Administration > Licence (Super Admin and Trust Admin): enter the licence key
+  from SAISCOM (paste it or choose the .lic file), check the details, activate with your password.
+  Works offline; nothing is sent to SAISCOM. Shows the end date, a reminder 30 days before it
+  and 30 days of grace after it. Data is never locked: login, records, backup, restore and
+  export always keep working.
+- New page Administration > Software Updates (Super Admin and Trust Admin):
+  shows the installed version and the update history, accepts a SAISCOM update file,
+  checks that it is genuine (SAISCOM signature) and fits this installation, and lets the
+  Trust Admin (or the Local Super Admin where there is no Trust Admin) approve it.
+- Nothing is installed from the browser. The computer administrator installs an approved
+  update with the SAISCOM update kit, which uses the approval recorded on this page.
+
+Version 1.0.1 - security update (no database changes)
+- User management: an account can manage only accounts of a lower authority level
+  (for example, a College Admin can no longer edit or reset the Trust Admin).
+- Trust Admins can add colleges only to their own trust and cannot create or delete trusts.
+- One Trust per installation: a second Trust cannot be created (add more colleges under the existing trust).
+- Settings are changed for one selected college at a time; other colleges keep their own values.
+  "Apply to several colleges" changes only the ticked fields in the ticked colleges, after a preview and confirmation.
+- Attendance: the subject must belong to the selected class.
+- PDF and Excel exports are recorded in the Activity Log (export type, scope, dates and row count only;
+  no student names, phone numbers or search text).
+
+Version 1.0.0 - first release
+- Institution, admissions (office and online), verification, students, academics, attendance, examinations,
+  fees, accounts, HR and payroll, library, certificates, reports, notifications, student portal,
+  users / roles / permissions, settings, audit log, backup and restore.
+- Windows one-click scripts: install, start, stop, system check, backup, restore, export, import, LAN, password reset.

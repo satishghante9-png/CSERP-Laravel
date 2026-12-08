@@ -1,0 +1,59 @@
+{
+  "product": "CampusSetuERP",
+  "version": "1.0.0",
+  "note": "Pinned runtime versions tested with CampusSetuERP 1.0.0. Every file is checked against its SHA-256 before it is used. Hashes were checked against the publisher's own published checksum on 2026-12-06.",
+  "components": {
+    "vcredist": {
+      "name": "Microsoft Visual C++ Redistributable 2015-2026 (x64)",
+      "version": "14.52.37029.0",
+      "file": "vc_redist.x64.exe",
+      "size": 18863624,
+      "sha256": "9c02c9ed120f671b900e6b9471d890e3b2414117a7e53f4ae2e855466fa2b7c9",
+      "urls": [
+        "https://download.visualstudio.microsoft.com/download/pr/78d061c5-9ef3-42ab-98ed-3309d1095dc4/9C02C9ED120F671B900E6B9471D890E3B2414117A7E53F4AE2E855466FA2B7C9/VC_redist.x64.exe"
+      ],
+      "checksum_source": "SHA-256 embedded by Microsoft in the download URL; Authenticode signature: Microsoft Corporation",
+      "signer": "Microsoft Corporation",
+      "min_installed": "14.50",
+      "delivery": "download"
+    },
+    "php": {
+      "name": "PHP (thread safe, x64)",
+      "version": "8.5.13",
+      "file": "php-8.5.13-Win32-vs17-x64.zip",
+      "size": 36539776,
+      "sha256": "792fe1553895ee98f9bc3c9d50c539910f7d0066676a6523207ca91429d4d475",
+      "urls": [
+        "https://windows.php.net/downloads/releases/php-8.5.13-Win32-vs17-x64.zip",
+        "https://windows.php.net/downloads/releases/archives/php-8.5.13-Win32-vs17-x64.zip"
+      ],
+      "checksum_source": "https://windows.php.net/downloads/releases/releases.json",
+      "delivery": "download"
+    },
+    "mariadb": {
+      "name": "MariaDB Server (x64, LTS)",
+      "version": "10.11.19",
+      "file": "mariadb-10.11.19-winx64.zip",
+      "size": 93557290,
+      "sha256": "398ea30e5036010bbebe01d2b1804280424dcc2626e36d8e95155c04d25a0490",
+      "urls": [
+        "https://archive.mariadb.org/mariadb-10.11.19/winx64-packages/mariadb-10.11.19-winx64.zip"
+      ],
+      "checksum_source": "https://archive.mariadb.org/mariadb-10.11.19/winx64-packages/sha256sums.txt",
+      "delivery": "download"
+    },
+    "apache": {
+      "name": "Apache HTTP Server (Apache Lounge build, x64)",
+      "version": "2.4.71-261112-VS18",
+      "file": "httpd-2.4.71-261112-Win64-VS18.zip",
+      "size": 14518924,
+      "sha256": "44961a929dff16b767b3adbcea55760a942a00239b2891dc55806be34029e1fc",
+      "urls": [
+        "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.71-261112-Win64-VS18.zip"
+      ],
+      "checksum_source": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.71-261112-Win64-VS18.zip.txt",
+      "delivery": "bundled",
+      "bundled_reason": "Apache Lounge removes older builds when a new one is published, so a pinned download link would stop working. The verified file is carried inside the EXE and checked again before use."
+    }
+  }
+}

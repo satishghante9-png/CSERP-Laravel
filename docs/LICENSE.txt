@@ -1,0 +1,43 @@
+CampusSetuERP - Software Licence
+Copyright (c) 2026 SAISCOM - AI SaaS LAB (saiscom.in). All rights reserved.
+
+1. CampusSetuERP (the application code, screens, reports, scripts and documentation
+   written for CampusSetuERP) is proprietary software of SAISCOM - AI SaaS LAB.
+
+2. The licensed institution (named in the purchase order / agreement with SAISCOM) may
+   install and use CampusSetuERP for its own trust and colleges, and may make backup
+   copies for that purpose.
+
+3. Without written permission from SAISCOM the licensee may not resell, sublicense,
+   rent, publish or distribute CampusSetuERP to third parties, or remove the
+   "Developed by SAISCOM - AI SaaS LAB" credit.
+
+4. Commercial terms, the number of colleges covered, warranty, support and updates are
+   as set out in the agreement between SAISCOM and the licensee. Where that agreement
+   differs from this file, the agreement applies.
+
+5. The data entered into CampusSetuERP (students, staff, fees, documents) belongs to the
+   licensee. The licensee is responsible for keeping backups and for protecting the
+   computer, the database and the .env file.
+
+THE SOFTWARE IS PROVIDED "AS IS", EXCEPT FOR ANY WARRANTY GIVEN IN THE AGREEMENT.
+
+----------------------------------------------------------------------------------
+Third-party open-source components (they remain under their own licences)
+----------------------------------------------------------------------------------
+- Laravel Framework 13 and most PHP libraries in /vendor ............... MIT
+- Bootstrap 5.3.3, Bootstrap Icons 1.11.3, Chart.js 4.4.4 ............... MIT
+- PhpSpreadsheet (Excel export) ........................................ MIT
+- dompdf, php-font-lib (PDF generation) ............................... LGPL-2.1
+- php-svg-lib .......................................................... LGPL-3.0
+- league/commonmark, league/config, nikic/php-parser, phpdotenv,
+  css-to-inline-styles .................................................. BSD-3-Clause
+- nette/utils, nette/schema ............................................. BSD-3-Clause (chosen option)
+- phpoption ............................................................. Apache-2.0
+- DejaVu fonts (embedded in PDFs, vendor/dompdf/dompdf/lib/fonts) ...... Bitstream Vera / DejaVu free font licence
+  (free to use and redistribute; https://dejavu-fonts.github.io/License.html)
+- sRGB ICC profile (dompdf) ............................................ see vendor/dompdf/dompdf/lib/res/sRGB2014.icc.LICENSE
+
+The full licence text of each component is in its folder under /vendor
+(LICENSE, LICENSE.md or COPYING) and in public/vendor. The LGPL components are
+used unmodified as separate libraries and may be replaced by the licensee.
